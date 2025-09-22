@@ -15,7 +15,6 @@ public class Domicilio {
     private String calle;
     private Integer numero;
     private Integer cp;
-    private String nombree;
     private Localidad localidad;
     //podriamos colocar como atributo a Sucursal pero se genera bidireccionalidad
     //private Domicilio domicilio;
